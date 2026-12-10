@@ -1,0 +1,7 @@
+# Para Netlify o Cloudflare Pages
+/HeyTevet          /heytevet/  301
+/Heytevet          /heytevet/  301
+/pago-paypal       /gracias/   301
+/donacion-mensual  /gracias/   301
+/admin             /           302
+/auth              /           302

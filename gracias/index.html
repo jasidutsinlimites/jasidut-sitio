@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gracias — Jasidut Sin Límites</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Frank+Ruhl+Libre:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/css/estilos.css">
+  <script src="/js/datos.js" defer></script>
+  <script src="/js/sitio.js" defer></script>
+</head>
+<body>
+  <div id="encabezado" data-tipo="principal"></div>
+  <main class="pagina-mensaje">
+    <div id="ok">
+      <h1>¡Gracias por tu aporte!</h1>
+      <p>PayPal está procesando tu pago. Recibirás la confirmación en tu correo. Gracias por hacer posible que estas enseñanzas lleguen a más personas.</p>
+    </div>
+    <div id="cancelado" class="oculto">
+      <h1>Pago cancelado</h1>
+      <p>No se completó el pago. Si fue un error, podés volver a intentarlo cuando quieras.</p>
+    </div>
+    <a href="/" class="btn btn-borde">Volver al sitio</a>
+  </main>
+  <div id="pie" data-tipo="principal"></div>
+  <script>
+    if (new URLSearchParams(location.search).has("cancelado")) {
+      document.getElementById("ok").classList.add("oculto");
+      document.getElementById("cancelado").classList.remove("oculto");
+    }
+  </script>
+</body>
+</html>

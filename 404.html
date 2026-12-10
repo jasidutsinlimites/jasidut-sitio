@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página no encontrada — Jasidut Sin Límites</title>
+  <link rel="icon" href="/img/logo.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/css/estilos.css">
+  <script>
+    // Si la dirección existe en minúsculas (ej. /HeyTevet), redirigir.
+    var p = location.pathname, m = p.toLowerCase();
+    if (p !== m) location.replace(m.endsWith("/") ? m : m + "/");
+  </script>
+</head>
+<body>
+  <main class="pagina-mensaje">
+    <h1 style="font-size:4.5rem">404</h1>
+    <p>La página que buscás no existe o se movió.</p>
+    <a href="/" class="btn btn-navy">Ir al inicio</a>
+  </main>
+</body>
+</html>

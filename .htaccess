@@ -1,0 +1,12 @@
+# Para hosting tipo GoDaddy / cPanel (Apache)
+ErrorDocument 404 /404.html
+RewriteEngine On
+
+# Forzar https
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]
+
+# Direcciones antiguas o con mayúsculas
+RewriteRule ^HeyTevet/?$ /heytevet/ [L,R=301,NC]
+RewriteRule ^(pago-paypal|donacion-mensual)/?$ /gracias/ [L,R=301,NC]
+RewriteRule ^(admin|auth|definir-contrasena)/?$ / [L,R=302,NC]

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jasidut Sin Límites — Manantiales de sabiduría jasídica en español</title>
+  <meta name="description" content="Traducciones del hebreo al español de libros esenciales de jasidut. Descubre los libros disponibles y patrocina el próximo manantial.">
+  <meta name="author" content="Jasidut Sin Límites">
+  <meta property="og:title" content="Jasidut Sin Límites">
+  <meta property="og:description" content="Diseminar los manantiales del jasidut para traer inmediatamente la redención al mundo.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://jasidutsinlimites.com/img/logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Frank+Ruhl+Libre:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/css/estilos.css">
+  <script src="/js/datos.js" defer></script>
+  <script src="/js/sitio.js" defer></script>
+</head>
+<body>
+  <div id="encabezado" data-tipo="principal"></div>
+
+  <main>
+    <!-- ===== PORTADA ===== -->
+    <section id="top" class="hero ripple-bg">
+      <div class="ripples" aria-hidden="true"></div>
+      <div class="hero-contenido fade-up">
+        <p class="etiqueta" style="margin-bottom:1.5rem">Jasidut Sin Límites</p>
+        <h1>
+          <span>Expandiendo los Manantiales </span>
+          <span>del Jasidut, acercando al mundo </span>
+          <span>a la Redención.</span>
+        </h1>
+        <p class="bajada">Sabiduría jasídica traducida del hebreo al español. Una invitación a beber de la Fuente.</p>
+        <div class="botones">
+          <a href="#disponibles" class="btn btn-negro">Libros</a>
+          <a href="#patrocinar" class="btn btn-acento">Dedicar un Libro</a>
+          <a href="#contacto" class="btn btn-borde">Contacto</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="ola" aria-hidden="true">
+      <svg viewBox="0 0 1200 80" preserveAspectRatio="none">
+        <path d="M0,40 C200,80 400,0 600,40 C800,80 1000,0 1200,40 L1200,80 L0,80 Z" fill="oklch(0.95 0.025 225)" opacity="0.6"/>
+        <path d="M0,50 C200,20 400,80 600,50 C800,20 1000,80 1200,50 L1200,80 L0,80 Z" fill="oklch(0.92 0.08 215)" opacity="0.35"/>
+      </svg>
+    </div>
+
+    <!-- ===== SOBRE EL PROYECTO ===== -->
+    <section id="sobre" class="seccion">
+      <div class="contenedor-sm">
+        <p class="etiqueta">Sobre el proyecto</p>
+        <h2 class="titulo-seccion" style="margin-bottom:2.5rem">Llevar los Manantiales al mundo de habla hispana</h2>
+        <div class="sobre-texto">
+          <p>Jasidut Sin Límites nace con una misión: acercar los Manantiales del Jasidut a cada vez más personas.</p>
+          <p>A través de traducciones fieles del hebreo original, publicamos obras fundamentales de la sabiduría jasídica. Gracias a una alianza con la editorial Maayanoteja, contamos con los derechos para traducir y publicar su catálogo en español.</p>
+          <p>Nuestro compromiso es preservar la fidelidad al texto original y transmitir sus enseñanzas con claridad, para que cada lector pueda beber de la Fuente.</p>
+        </div>
+        <div class="fundador">
+          <img src="/img/moises.jpg" alt="Rabino Moisés Waisberg, fundador y director de Jasidut Sin Límites">
+          <div>
+            <p class="cargo">Fundador y director</p>
+            <h3>Rabino Moisés Waisberg</h3>
+            <p class="sub">Fundador y director de Jasidut Sin Límites</p>
+            <p class="bio">Desde hace años me dedico a la traducción y difusión del Jasidut en español. Gracias a una alianza con la editorial Maayanoteja, tengo el privilegio de traducir y publicar sus obras para acercar los Manantiales del Jasidut a miles de lectores de habla hispana.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LIBROS PUBLICADOS (se llenan desde js/datos.js) ===== -->
+    <section id="disponibles" class="seccion fondo-mist">
+      <div class="contenedor">
+        <p class="etiqueta">Libros publicados</p>
+        <h2 class="titulo-seccion">Para beber de la Fuente</h2>
+        <p class="subtitulo">Cada uno disponible para llevar a tu biblioteca y a tu corazón.</p>
+        <div id="lista-publicados" class="grilla-libros"></div>
+      </div>
+    </section>
+
+    <!-- ===== DEDICAR / PATROCINAR ===== -->
+    <section id="patrocinar" class="seccion fondo-mist">
+      <div class="contenedor-md">
+        <p class="etiqueta">Dedicar el próximo manantial</p>
+        <h2 class="titulo-seccion" style="margin-bottom:1.5rem">Dedica un libro a alguien especial</h2>
+        <div class="patrocinar-intro">
+          <p>La publicación de un libro de Torá es una forma eterna de honrar una ocasión especial o preservar la memoria de un ser querido.</p>
+          <p>Al patrocinar una obra, te conviertes en partícipe de la difusión de estas enseñanzas y compartes el mérito de cada persona que beba de esta Fuente.</p>
+        </div>
+        <div id="patrocinio"></div>
+      </div>
+    </section>
+
+    <!-- ===== POR QUÉ PATROCINAR ===== -->
+    <section class="seccion">
+      <div class="contenedor-md">
+        <p class="etiqueta">¿Por qué patrocinar un libro?</p>
+        <h2 class="titulo-seccion" style="margin-bottom:3.5rem">Porque hay méritos que trascienden el tiempo</h2>
+        <div class="grilla-puntos">
+          <div class="punto tarjeta"><div class="cab"><span class="num">1</span><h3>Llevas Torá a nuevas almas</h3></div>
+            <p>Cada traducción abre las puertas de la sabiduría jasídica a personas que aún no podían acceder a ella.</p></div>
+          <div class="punto tarjeta"><div class="cab"><span class="num">2</span><h3>Honras a quienes más amas</h3></div>
+            <p>Dedica tu patrocinio en honor o en memoria de un ser querido y liga su nombre a estas enseñanzas.</p></div>
+          <div class="punto tarjeta"><div class="cab"><span class="num">3</span><h3>Tu nombre queda unido a estas enseñanzas</h3></div>
+            <p>El nombre del patrocinador permanece para siempre junto a la difusión de estas palabras de Torá.</p></div>
+          <div class="punto tarjeta"><div class="cab"><span class="num">4</span><h3>Tu impacto continúa generación tras generación</h3></div>
+            <p>Las aguas que ayudas a difundir seguirán llegando a nuevos lectores mucho después de hoy.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NOVEDADES ===== -->
+    <section class="seccion fondo-mist">
+      <div class="contenedor-xs centro">
+        <p class="etiqueta">Mantente conectado</p>
+        <h2 class="titulo-seccion">Déjanos tu correo para enterarte de los próximos manantiales</h2>
+        <p style="color:var(--muted);margin-bottom:2rem">Te avisaremos cuando haya nuevos libros disponibles y nuevas oportunidades de patrocinio.</p>
+        <form class="form-linea" onsubmit="enviarNewsletter(event)">
+          <input name="correo" type="email" required maxlength="255" placeholder="tu@correo.com" class="campo">
+          <button type="submit" class="btn btn-navy">Suscribirme</button>
+        </form>
+        <p class="mensaje-ok oculto">¡Gracias! Quedaste suscrito a los próximos manantiales.</p>
+      </div>
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section id="contacto" class="seccion">
+      <div class="contenedor-xs">
+        <p class="etiqueta">Contacto</p>
+        <h2 class="titulo-seccion">Escríbenos</h2>
+        <p class="subtitulo" style="margin-bottom:2.5rem">Para preguntas, dedicatorias especiales o colaboraciones.</p>
+        <form class="form-contacto tarjeta" onsubmit="enviarContacto(event)">
+          <div><label class="rotulo" for="c-nombre">Nombre</label><input id="c-nombre" name="nombre" required maxlength="100" class="campo"></div>
+          <div><label class="rotulo" for="c-correo">Correo</label><input id="c-correo" name="correo" type="email" required maxlength="255" class="campo"></div>
+          <div><label class="rotulo" for="c-mensaje">Mensaje</label><textarea id="c-mensaje" name="mensaje" required rows="5" maxlength="2000" class="campo"></textarea></div>
+          <button type="submit" class="btn btn-navy btn-bloque">Enviar mensaje</button>
+          <p class="mensaje-ok oculto" style="margin-top:0">Recibimos tu mensaje. ¡Gracias por escribirnos!</p>
+          <p class="mensaje-error oculto centro" style="margin-top:0"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="pie" data-tipo="principal"></div>
+</body>
+</html>
